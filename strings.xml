@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Расписание</string>
+    <string name="widget_label">Следующий урок</string>
+    <string name="widget_description">Следующий урок и уроки дальше</string>
+</resources>
